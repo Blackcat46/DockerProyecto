@@ -1,0 +1,29 @@
+# Carpetas generadas automáticamente por el Makefile
+contenedor-c/bin/
+contenedor-c/obj/
+contenedor-c/output/
+
+# Imágenes generadas
+*.jpg
+*.jpeg
+*.png
+
+# Salida del contenedor Python
+contenedor-python/output/
+
+# Archivos temporales del sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores
+*.swp
+*~
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Variables de entorno
+.env
